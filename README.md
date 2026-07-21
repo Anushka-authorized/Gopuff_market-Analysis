@@ -83,6 +83,5 @@ Feel free to open a pull request or create an issue.
 
 ## 📧 Contact
 
-If you have questions or want a customized version of this project, reach out anytime.
-+91-8459414569
+If you have questions or want a customized version of this project, reach out anytime at anushkaa9797@gmail.com
 ---
